@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DNS-Based Load Distribution &amp; Server Monitoring</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script>
+        (function () {
+            const token = localStorage.getItem("dnslb_token");
+            window.location.replace(token ? "dashboard.html" : "login.html");
+        })();
+    </script>
+</head>
+<body class="login-page">
+    <div class="text-center text-secondary">
+        <p>Redirecting to DNS Load Distribution Control Plane...</p>
+        <a href="login.html" class="text-info">Continue to Login</a>
+    </div>
+</body>
+</html>
